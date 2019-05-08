@@ -3,7 +3,7 @@
 
 Utiliza la librería Facebook4J para realizar la conexión con el API de Facebook 
 
-Proyecto:
+### Proyecto:
 diagram : ![file:///C:/Users/locotromom12/Desktop/mapa.png](file:///C:/Users/locotromom12/Desktop/mapa.png)
 
 clases:
@@ -18,7 +18,7 @@ Métodos:
 -Facebook configFacebook(Properties props) Método que se encarga de inicializar la conexión con Facebook utilizando las propiedades dentro del archivo de configuración.
 
 
-guia : 
+### guia : 
 copiar :https://github.com/luisagalva/fbcmd4j.git
 
 1-Configuración de las propiedades
