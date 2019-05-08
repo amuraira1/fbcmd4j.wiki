@@ -18,7 +18,7 @@ Métodos:
 -Facebook configFacebook(Properties props) Método que se encarga de inicializar la conexión con Facebook utilizando las propiedades dentro del archivo de configuración.
 
 
-### guia : 
+### Guia : 
 copiar :https://github.com/luisagalva/fbcmd4j.git
 
 1-Configuración de las propiedades
