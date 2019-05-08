@@ -4,7 +4,7 @@
 Utiliza la librería Facebook4J para realizar la conexión con el API de Facebook 
 
 Proyecto:
-diagrama![file:///C:/Users/locotromom12/Desktop/mapa.png](file:///C:/Users/locotromom12/Desktop/mapa.png)
+diagrama![file:///C:/Users/locotromom12/Desktop/mapa.png]
 
 clases:
 org.fbcmd4j.Main :Clase principal 
